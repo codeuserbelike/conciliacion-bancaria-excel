@@ -1,0 +1,65 @@
+{
+  "empresa": "Comercializadora Caribe S.A.S.",
+  "periodo": "Marzo 2026",
+  "total_registros_erp": 2955,
+  "total_registros_banco": 2985,
+  "total_partidas_conciliacion": 3030,
+  "partidas_conciliadas": 2760,
+  "partidas_abiertas": 270,
+  "tasa_conciliacion_exacta_pct": 91.09,
+  "tasa_conciliacion_operativa_pct": 94.06,
+  "total_monto_erp_cop": 4896031600.0,
+  "total_monto_banco_cop": 4859473700.0,
+  "diferencia_neta_cop": 36557900.0,
+  "diferencia_absoluta_total_cop": 135817300.0,
+  "por_estado": {
+    "Conciliada": {
+      "cantidad": 2760,
+      "porcentaje": 91.09,
+      "monto_erp_cop": 4558297200.0,
+      "monto_banco_cop": 4558297200.0,
+      "diferencia_neta_cop": 0.0,
+      "diferencia_absoluta_cop": 0.0
+    },
+    "Diferencia de fecha (tránsito)": {
+      "cantidad": 90,
+      "porcentaje": 2.97,
+      "monto_erp_cop": 150735800.0,
+      "monto_banco_cop": 150735800.0,
+      "diferencia_neta_cop": 0.0,
+      "diferencia_absoluta_cop": 0.0
+    },
+    "Diferencia de monto": {
+      "cantidad": 60,
+      "porcentaje": 1.98,
+      "monto_erp_cop": 101593100.0,
+      "monto_banco_cop": 101386100.0,
+      "diferencia_neta_cop": 207000.0,
+      "diferencia_absoluta_cop": 1357200.0
+    },
+    "Duplicado": {
+      "cantidad": 30,
+      "porcentaje": 0.99,
+      "monto_erp_cop": 0.0,
+      "monto_banco_cop": 47067900.0,
+      "diferencia_neta_cop": -47067900.0,
+      "diferencia_absoluta_cop": 47067900.0
+    },
+    "Faltante en extracto bancario": {
+      "cantidad": 45,
+      "porcentaje": 1.49,
+      "monto_erp_cop": 85405500.0,
+      "monto_banco_cop": 0.0,
+      "diferencia_neta_cop": 85405500.0,
+      "diferencia_absoluta_cop": 85405500.0
+    },
+    "Faltante en libro contable": {
+      "cantidad": 45,
+      "porcentaje": 1.49,
+      "monto_erp_cop": 0.0,
+      "monto_banco_cop": 1986700.0,
+      "diferencia_neta_cop": -1986700.0,
+      "diferencia_absoluta_cop": 1986700.0
+    }
+  }
+}
